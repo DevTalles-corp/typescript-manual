@@ -14,12 +14,12 @@ npm run check:watch  # en otra terminal: revisa los tipos al guardar
 
 Vite **no revisa tipos**, solo los borra. Por eso `check:watch` debe correr en otra terminal.
 
-| Script | Qué hace |
-|---|---|
-| `npm run dev` | Servidor de desarrollo |
-| `npm run check` | Revisa los tipos una vez (`tsc --noEmit`) |
-| `npm run check:watch` | Revisa los tipos al guardar |
-| `npm run build` | Revisa los tipos y genera `dist/` |
+| Script                | Qué hace                                  |
+| --------------------- | ----------------------------------------- |
+| `npm run dev`         | Servidor de desarrollo                    |
+| `npm run check`       | Revisa los tipos una vez (`tsc --noEmit`) |
+| `npm run check:watch` | Revisa los tipos al guardar               |
+| `npm run build`       | Revisa los tipos y genera `dist/`         |
 
 ## Estructura
 
@@ -49,6 +49,8 @@ src/
 
 ## Crear una lección
 
+En caso de que ocupemos crear una nueva
+
 ```ts
 /**
  * Título de la lección
@@ -63,9 +65,6 @@ import { print } from '../helpers/print';
 print('Hola Mundo');
 ```
 
-
 ## Configuración
 
 - **`erasableSyntaxOnly: false`**: el template de Vite lo trae en `true`, pero el curso enseña enums, namespaces y parameter properties.
-- **Decoradores estándar**: Vite 8 (Oxc) todavía no los transforma. `vite.config.ts` usa `@rolldown/plugin-babel` + `@babel/plugin-proposal-decorators` (versión `2023-11`), como indica la [guía de migración de Vite](https://vite.dev/guide/migration#javascript-transforms-by-oxc).
-- **Zod** ya está instalado para la clase `09-genericos/06-validar-con-zod.ts`.
