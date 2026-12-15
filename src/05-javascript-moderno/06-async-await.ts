@@ -21,9 +21,13 @@ const getHeroById = async (id: number) => {
   return hero;
 };
 
-print('Buscando héroe...');
-const ironman = await getHeroById(1);
-print('Encontrado', ironman);
+try {
+  print('Buscando héroe...');
+  const ironman = await getHeroById(10);
+  print('Encontrado', ironman);
+} catch (error) {
+  print(error);
+}
 
 // Varias promesas en paralelo
 const team = await Promise.all([getHeroById(2), getHeroById(3)]);
