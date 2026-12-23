@@ -6,6 +6,7 @@ interface Pokemon {
   height: number;
   weight: number;
   types: Type[];
+  sprite: string;
 }
 
 interface Type {
@@ -36,3 +37,5 @@ print(`#${pikachu.id} ${pikachu.name} `);
 print('Tipos:', JSON.stringify(pikachu.types));
 
 print(`Altura: ${pikachu.height / 10} m | Peso: ${pikachu.weight / 10} kg`);
+
+print(`Sprite: ${pikachu.sprite}`);
